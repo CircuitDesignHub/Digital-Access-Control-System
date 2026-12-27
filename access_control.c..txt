@@ -1,0 +1,22 @@
+
+#include <stdio.h>
+
+int main() {
+int A, B, access;
+
+printf("Enter switch A (0 or 1): ");
+scanf("%d", &A);
+
+printf("Enter switch B (0 or 1): ");
+scanf("%d", &B);
+
+access = A && B;
+
+if (access == 1) {
+printf("Access Granted\n");
+} else {
+printf("Access Denied\n");
+}
+
+return 0;
+}

@@ -1,0 +1,26 @@
+# Digital Access-Control System Using Logic Gates
+
+## Project Description
+This project demonstrates a simple digital access-control system using two input switches and a 74HC08 AND gate.
+
+## Components Used
+- 74HC08 AND Gate IC
+- Two input switches
+- Red LED
+- 220Ω resistor
+- Breadboard
+- Jumper wires
+- 5V DC power supply
+
+## Working Principle
+Access is granted only when both switches are ON. The AND gate controls the LED output.
+
+## Boolean Expression
+Y = A AND B
+
+## Files Included
+- Project report (PDF)
+- C source code
+
+## Simulation
+Tinkercad simulation link: [https://www.tinkercad.com/things/2fne0IuMZXu/editel?returnTo=%2Fdashboard&sharecode=XDJRuRM09bQFbTre_y6xa3ZbHSVEh7kj4O6xvRoYABQ]
